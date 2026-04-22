@@ -85,8 +85,7 @@ Created three new SLAs, Sev-A (Grace Period; 1 Hour, Schedule; 24/7), Sev-B (Gra
 <br />
 
 <p>
-<img width="981" height="482" alt="image" src="https://github.com/user-attachments/assets/2f480330-4987-4d08-84a9-557e23647639" />
-
+<img width="981" height="482" alt="image" src="https://github.com/user-attachments/assets/2f480330-4987-4d08-84a9-557e23647639" /> <img width="977" height="717" alt="image" src="https://github.com/user-attachments/assets/d63a7f02-dc0d-4c21-85b6-674fb6d33bb6" />
 </p>
 <p>
 Created five new help topics for users to choose from when submitting tickets. They were "Business Critical Outage", "Personal Computer Issues", "Equipment Request", "Password Reset", and "Other".
