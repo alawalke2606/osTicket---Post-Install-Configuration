@@ -45,9 +45,50 @@ Created new department called "SysAdmins"
 <br />
 
 <p>
+<img width="976" height="371" alt="image" src="https://github.com/user-attachments/assets/950aaecc-b3d5-4adc-b325-b316d1cbf670" /> <img width="963" height="365" alt="image" src="https://github.com/user-attachments/assets/81a7ceed-4e74-48c6-b99b-8311eacdcf1b" />
+</p>
+<p>
+Created new team called "Online Banking"
+</p>
+<br />
+
+<p>
+<img width="989" height="748" alt="image" src="https://github.com/user-attachments/assets/a3a7a92e-302a-4345-a58a-a788e4c3e7bd" />
+</p>
+<p>
+Allowed any user to create tickets by leaving the "Registration Required" box unchecked.
+</p>
+<br />
+
+<p>
+<img width="1027" height="407" alt="image" src="https://github.com/user-attachments/assets/29b29b0f-e618-4255-8791-516989433441" /> <img width="973" height="454" alt="image" src="https://github.com/user-attachments/assets/055c595e-9414-463a-bbf0-ba51a1e43a3d" />
+</p>
+<p>
+Created two new agent roles. Bob Smith under the SysAdmins department and Bobbi Smith under the Support department.
+</p>
+<br />
+
+<p>
+<img width="979" height="378" alt="image" src="https://github.com/user-attachments/assets/ae91235b-b76b-4458-9cf0-d23782ef3723" /> <img width="973" height="434" alt="image" src="https://github.com/user-attachments/assets/a75f976b-fefd-4160-af8b-05d1c218411b" />
+</p>
+<p>
+Created two new user roles, Jack and Jill.
+</p>
+<br />
+
+<p>
+<img width="973" height="359" alt="image" src="https://github.com/user-attachments/assets/0311e8ad-ce1e-43af-9bde-5a594a9b7430" /> <img width="994" height="479" alt="image" src="https://github.com/user-attachments/assets/e99169f6-1c74-41f5-bf94-9487d25bcc17" />
+</p>
+<p>
+Created three new SLAs, Sev-A (Grace Period; 1 Hour, Schedule; 24/7), Sev-B (Grace Period; 4 Hours, Schedule; 24/7), Sev-C (Grace Period; 8 Hours, Schedule; Business Hours)
+</p>
+<br />
+
+<p>
+<img width="981" height="482" alt="image" src="https://github.com/user-attachments/assets/2f480330-4987-4d08-84a9-557e23647639" />
 
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Created five new help topics for users to choose from when submitting tickets. They were "Business Critical Outage", "Personal Computer Issues", "Equipment Request", "Password Reset", and "Other".
 </p>
 <br />
